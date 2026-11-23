@@ -2,7 +2,7 @@
 
 ### Chemical & Biological Engineering | Energy Analytics | Data Science
 
-I'm an engineering professional with a background in Chemical and Biological Engineering from the University of Waikato, with a strong interest in energy systems, renewable energy and data analytics.
+I have an academic background in Chemical and Biological Engineering from the University of Waikato, with a strong interest in energy systems, renewable energy and data analytics.
 
 I'm developing my skills in data science and machine learning, applying analytical techniques to real-world energy challenges.
 
