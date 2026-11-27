@@ -2,16 +2,18 @@
 
 ### Chemical & Biological Engineering | Energy Analytics | Data Science
 
-I have an academic background in Chemical and Biological Engineering from the University of Waikato, with a strong interest in energy systems, renewable energy and data analytics.
+My academic background is in Chemical and Biological Engineering at the University of Waikato. I'm particularly interested in applying data analytics and machine learning to energy systems and electricity markets.
 
-I'm developing my skills in data science and machine learning, applying analytical techniques to real-world energy challenges.
+Through my academic and data science projects, I've worked with New Zealand electricity data, analysed renewable generation trends, investigated electricity demand patterns and developed predictive models.
+
+I'm continuing to build my skills in Python, statistical analysis, data visualisation and machine learning, with a focus on practical applications in the energy sector.
 
 ### 🎓 Background
 
 - Chemical and Biological Engineering – University of Waikato
-- Experience with energy systems analysis and techno-economic assessment
-- Research experience in industrial thermal energy storage
-- Currently developing skills through a Data Science & AI programme
+- Academic project work in energy systems analysis and techno-economic assessment
+- Research experience in industrial thermal energy systems
+- Data Science & AI programme
 
 ### 🛠️ Technical Skills
 
@@ -40,40 +42,51 @@ I'm developing my skills in data science and machine learning, applying analytic
 
 **1. New Zealand Electricity Generation Analysis (2010–2025)**
 
-Analysed New Zealand's electricity generation trends using monthly data from Ember Energy.
+Analysed changes in New Zealand's electricity generation mix using monthly data from Ember Energy.
 
 - Investigated renewable and fossil-fuel generation trends.
-- Used Python for data processing, analysis and visualisation.
+- Used Python for data processing, statistical analysis and visualisation.
+- Examined changes in renewable generation share and individual energy sources.
 - Developed an interactive Tableau dashboard.
 
 [View Project on GitHub](https://github.com/Ss647/nz-electricity-generation-analysis)
 
 [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/shivani.singh2458/viz/NewZealandElectricityGenerationDashboard20102025/Dashboard1#1)
 
-**2. New Zealand Electricity Demand Analysis**
+**2. New Zealand Electricity Demand Forecasting – Central North Island (2021–2025)**
 
-Developing data-driven approaches to investigate electricity demand patterns and relationships with weather variables.
+Developed machine-learning models to investigate one-hour-ahead electricity demand forecasting using historical demand, weather conditions, temporal features and electricity-market variables.
+
+- Integrated electricity data from the Electricity Authority with weather observations from NIWA.
+- Applied feature engineering and sequential feature selection.
+- Developed and compared Linear Regression, Decision Tree, Random Forest and Stacking models.
+- Evaluated model performance using chronological training, validation and testing.
+- Developed an interactive Streamlit application to explore demand patterns, model performance and predictor importance.
 
 **3. New Zealand Wholesale Electricity Price Forecasting**
 
-Exploring machine learning techniques to forecast half-hourly wholesale electricity prices across New Zealand's five electricity regions.
+Investigated machine-learning approaches for forecasting half-hourly wholesale electricity prices across New Zealand's five electricity regions.
+
+- Explored electricity-market data and regional price patterns.
+- Applied data analysis and feature engineering techniques.
+- Compared predictive modelling approaches for short-term price forecasting.
 
 ### 🌱 Currently Learning
 
 - Advanced Python and data analysis
 - SQL and database querying
 - Machine learning and predictive modelling
-- Applying data science to energy markets
+- Applying data science to electricity markets
 
 ### 🎯 Areas of Interest
 
 - Energy Analytics
 - Electricity Markets
 - Renewable Energy
-- Energy Forecasting
+- Electricity Demand and Price Forecasting
 - Data Science and Machine Learning
 - Energy Transition and Sustainability
 
 ---
 
-*Interested in using data and engineering knowledge to solve practical challenges in the energy sector.*
+I'm interested in combining engineering knowledge and data analytics to investigate practical challenges in New Zealand's energy sector.
