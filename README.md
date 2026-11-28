@@ -53,15 +53,18 @@ Analysed changes in New Zealand's electricity generation mix using monthly data 
 
 [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/shivani.singh2458/viz/NewZealandElectricityGenerationDashboard20102025/Dashboard1#1)
 
-**2. New Zealand Electricity Demand Forecasting – Central North Island (2021–2025)**
+### 2. Hourly Electricity Demand Forecasting – Central North Island, New Zealand (2021–2025)
 
-Developed machine-learning models to investigate one-hour-ahead electricity demand forecasting using historical demand, weather conditions, temporal features and electricity-market variables.
+**Tools:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Streamlit
 
-- Integrated electricity data from the Electricity Authority with weather observations from NIWA.
-- Applied feature engineering and sequential feature selection.
-- Developed and compared Linear Regression, Decision Tree, Random Forest and Stacking models.
-- Evaluated model performance using chronological training, validation and testing.
-- Developed an interactive Streamlit application to explore demand patterns, model performance and predictor importance.
+Developed machine-learning models to forecast hourly electricity demand in New Zealand's Central North Island by integrating historical electricity demand, generation, wholesale electricity prices and weather observations.
+
+- Prepared and integrated half-hourly electricity data with hourly weather observations and engineered temporal, weather and lagged predictors.
+- Compared Linear Regression, Decision Tree, Random Forest and Stacking models using chronological training, validation and held-out test periods.
+- Achieved an **R² of 0.9933** and **RMSE of 0.0139 GWh** with the Random Forest model on the 2025 test dataset.
+- Developed an interactive Streamlit dashboard featuring demand exploration, forecast performance evaluation and feature importance analysis.
+
+**Project links:** [GitHub Repository](https://github.com/Ss647/electricity-demand-forecasting-cni) | [Live Streamlit Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgyxegm4yvc.streamlit.app/)
 
 **3. New Zealand Wholesale Electricity Price Forecasting**
 
