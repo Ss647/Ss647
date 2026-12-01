@@ -66,13 +66,23 @@ Developed machine-learning models to forecast hourly electricity demand in New Z
 
 **Project links:** [GitHub Repository](https://github.com/Ss647/electricity-demand-forecasting-cni) | [Live Streamlit Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgyxegm4yvc.streamlit.app/)
 
-**3. New Zealand Wholesale Electricity Price Forecasting**
 
-Investigated machine-learning approaches for forecasting half-hourly wholesale electricity prices across New Zealand's five electricity regions.
+### Project 3: Wholesale Electricity Price Forecasting – New Zealand
 
-- Explored electricity-market data and regional price patterns.
-- Applied data analysis and feature engineering techniques.
-- Compared predictive modelling approaches for short-term price forecasting.
+**Data Science Capstone Project | 2026**
+
+Developed regional machine-learning models to forecast half-hourly wholesale electricity prices across New Zealand's five pricing regions.
+
+- Analysed historical wholesale prices, electricity demand, generation and weather data.
+- Compared Ridge Regression, Random Forest and XGBoost across seven feature configurations.
+- Applied chronological train, validation and test splits, with time-series cross-validation.
+- Achieved test R² scores between 0.55 and 0.64 across the five regions.
+- Investigated model performance, regional price patterns and challenges in forecasting extreme price spikes.
+
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost, Jupyter Notebook.
+
+**Project resources:** [GitHub Repository](REPOSITORY_URL) | [Visualisation Gallery](GALLERY_URL) | [Presentation](PRESENTATION_URL)
+
 
 ### 🌱 Currently Learning
 
