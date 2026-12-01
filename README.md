@@ -81,7 +81,9 @@ Developed regional machine-learning models to forecast half-hourly wholesale ele
 
 **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost, Jupyter Notebook.
 
-**Project resources:** [GitHub Repository](REPOSITORY_URL) | [Visualisation Gallery](GALLERY_URL) | [Presentation](PRESENTATION_URL)
+
+**Project resources:** [GitHub Repository](https://github.com/Ss647/nz-wholesale-electricity-price-forecasting) | [Visualisation Gallery](https://github.com/Ss647/nz-wholesale-electricity-price-forecasting/blob/main/Electricity_Price_Visualisations.pdf) | [Presentation](https://github.com/Ss647/nz-wholesale-electricity-price-forecasting/blob/main/Electricity%20Price%20Presentation%20.pdf)
+
 
 
 ### 🌱 Currently Learning
