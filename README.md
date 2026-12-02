@@ -64,7 +64,7 @@ Developed machine-learning models to forecast hourly electricity demand in New Z
 - Achieved an **R² of 0.9933** and **RMSE of 0.0139 GWh** with the Random Forest model on the 2025 test dataset.
 - Developed an interactive Streamlit dashboard featuring demand exploration, forecast performance evaluation and feature importance analysis.
 
-**Project links:** [GitHub Repository](https://github.com/Ss647/electricity-demand-forecasting-cni) | [Live Streamlit Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgyxegm4yvc.streamlit.app/)
+**Project links:** [GitHub Repository](https://github.com/Ss647/electricity-demand-forecasting-cni) | [Streamlit Dashboard](https://electricity-demand-forecasting-cni-hse3lrrnzgfkgyxegm4yvc.streamlit.app/)
 
 
 ### Project 3: Wholesale Electricity Price Forecasting – New Zealand
